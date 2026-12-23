@@ -1,3 +1,10 @@
-pandas
-scikit-learn
-openpyxl
+# Bibliotecas usadas pelo projeto (instale com: pip install -r requirements.txt)
+numpy>=1.26          # contas com vetores e matrizes
+pandas>=2.1          # leitura e limpeza da planilha
+scikit-learn>=1.4    # regressão linear, regressão logística, árvore de decisão, métricas
+matplotlib>=3.8      # gráficos
+rich>=13.0           # interface bonita no terminal
+joblib>=1.3          # salvar e carregar modelos treinados
+
+# Desenvolvimento
+pytest>=8.0          # testes automatizados

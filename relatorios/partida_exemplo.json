@@ -1,0 +1,71 @@
+{
+  "campeao": "Jinx",
+  "palpite": "Jinx",
+  "confianca": 0.9127670328966805,
+  "passos": [
+    {
+      "pergunta": "Seu campeão ataca à distância (não é corpo a corpo)?",
+      "resposta": 1.0,
+      "ganho_esperado_bits": 0.805,
+      "prob_alvo": 0.0117,
+      "entropia_bits": 6.585,
+      "favorito": "Ahri"
+    },
+    {
+      "pergunta": "O dano principal do seu campeão é mágico (AP)?",
+      "resposta": 0.0,
+      "ganho_esperado_bits": 0.771,
+      "prob_alvo": 0.0289,
+      "entropia_bits": 5.63,
+      "favorito": "Akshan"
+    },
+    {
+      "pergunta": "Seu campeão é uma personagem feminina?",
+      "resposta": 1.0,
+      "ganho_esperado_bits": 0.755,
+      "prob_alvo": 0.0585,
+      "entropia_bits": 4.777,
+      "favorito": "Ashe"
+    },
+    {
+      "pergunta": "Seu campeão foi lançado antes de 2013?",
+      "resposta": 0.0,
+      "ganho_esperado_bits": 0.629,
+      "prob_alvo": 0.1004,
+      "entropia_bits": 4.083,
+      "favorito": "Jinx"
+    },
+    {
+      "pergunta": "Seu campeão é recente (lançado de 2019 para cá)?",
+      "resposta": 0.0,
+      "ganho_esperado_bits": 0.629,
+      "prob_alvo": 0.1716,
+      "entropia_bits": 3.684,
+      "favorito": "Jinx"
+    },
+    {
+      "pergunta": "Seu campeão é humano?",
+      "resposta": 1.0,
+      "ganho_esperado_bits": 0.621,
+      "prob_alvo": 0.3195,
+      "entropia_bits": 3.268,
+      "favorito": "Jinx"
+    },
+    {
+      "pergunta": "Seu campeão é um Assassino?",
+      "resposta": 0.0,
+      "ganho_esperado_bits": 0.612,
+      "prob_alvo": 0.5067,
+      "entropia_bits": 3.164,
+      "favorito": "Jinx"
+    },
+    {
+      "pergunta": "Seu campeão é de Zaun?",
+      "resposta": 1.0,
+      "ganho_esperado_bits": 0.629,
+      "prob_alvo": 0.8721,
+      "entropia_bits": 0.957,
+      "favorito": "Jinx"
+    }
+  ]
+}
